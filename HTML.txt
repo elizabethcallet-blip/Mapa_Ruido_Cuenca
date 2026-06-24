@@ -272,7 +272,7 @@
 
 <script>
     // ============================================================
-    // CONFIGURACIÓN
+    // CONFIGURACIÓN - NUEVA URL DE APPS SCRIPT
     // ============================================================
     const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwhw13hkl9SpZskhefbJKc5hdhITDxXrsEp62JhoPh0aCx4aFrJ0Th3F0El4yTzaW4vLA/exec";
     
